@@ -1,5 +1,8 @@
 // main.js - Quản lý game chính
 // Chức năng của main.js là khởi tạo game, xử lý sự kiện và quản lý trạng thái game. Nó sẽ gọi các hàm từ các module khác để thực hiện các chức năng cụ thể như tạo lưới, xử lý âm thanh, cập nhật giao diện người dùng, v.v.
+import { unlockSound } from './sound.js';
+unlockSound(); // Kích hoạt âm thanh sau tương tác đầu tiên
+
 import { showDifficultyOverlay, createMainMenu } from './mainmenu.js';
 import { getGridSizeByLevel } from './utils.js'; // Tính toán kích thước lưới theo level
 import { createGrid } from './grid.js';

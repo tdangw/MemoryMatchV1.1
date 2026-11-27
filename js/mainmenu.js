@@ -1,3 +1,7 @@
+// Mainmenu.js
+
+import { unlockSound } from './sound.js';
+unlockSound(); // Kích hoạt âm thanh sau tương tác đầu tiên
 import { showSettingsPanel } from './settings.js';
 import { gameState, resetGame } from './gameState.js';
 import { initializeLevel } from './main.js';
@@ -134,7 +138,7 @@ export function createMainMenu() {
     {
       text: 'ℹ️ Thông tin',
       action: () => {
-        showInfoModal('📜Thông tin game', `🎴Memory Match<br>✨Tác giả: Đăng & 🤖<br>ℹ️Phiên bản ${VERSION}`);
+        showInfoModal('📜Thông tin game', `🎴Memory Match<br>✨Tác giả: Đăng<br>ℹ️Phiên bản ${VERSION}`);
       },
     },
     {
